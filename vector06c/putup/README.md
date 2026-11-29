@@ -27,11 +27,11 @@ controls:
 
 Музыка адаптирована из игры «Snake it» для MSX.
 
-См. также версию Put-Up на Godot: https://github.com/svofski/potap
+См. также [Put-Up на Godot](https://github.com/svofski/potap) и [ремастер](../putup_remastered).
 
 Ссылки на журнал «MSX Magazine» 1987–10, в котором была опубликована игра:
 
-Рецензия редактора: https://archive.org/details/msx-magazine-1987/MSX%E3%83%9E%E3%82%AC%E3%82%B8%E3%83%B3%201987/MsxMagazine198710.pdf/page/n121
-Исходный код для MSX-1: https://archive.org/details/msx-magazine-1987/MSX%E3%83%9E%E3%82%AC%E3%82%B8%E3%83%B3%201987/MsxMagazine198710.pdf/page/n205
+- [Рецензия редактора](https://archive.org/details/msx-magazine-1987/MSX%E3%83%9E%E3%82%AC%E3%82%B8%E3%83%B3%201987/MsxMagazine198710.pdf/page/n121)
+- [Исходный код для MSX-1](https://archive.org/details/msx-magazine-1987/MSX%E3%83%9E%E3%82%AC%E3%82%B8%E3%83%B3%201987/MsxMagazine198710.pdf/page/n205)
 
 ![Screenshot 1](screen.jpg)
