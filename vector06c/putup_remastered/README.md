@@ -12,6 +12,9 @@ authors:
   - msx_magazine
   - schetmash
   - escoman
+controls:
+  rows:
+    - ["left", "right", "down", "space"]
 ---
 
 Ремастер классического [Putup](../putup) выполненный [Алексеем Сарминым](../../authors/escoman).

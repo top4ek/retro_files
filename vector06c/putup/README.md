@@ -17,8 +17,7 @@ youtube:
   - http://www.youtube.com/watch?v=WICkvztVQ-k
 controls:
   rows:
-    - [~, "up", ~, ~]
-    - ["left", "down", "right", "space"]
+    - ["left", "right", "down", "space"]
 ---
 
 Красивая игра, перенесённая с MSX. Оригинал был написан на Бейсике г-ном Юйчи Аго (吾郷裕一さん),
