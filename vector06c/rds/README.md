@@ -47,8 +47,8 @@ url: https://github.com/ImproverX/RDS
 - [RDS 3.07](rds307.rom)
 - [RDS 3.06](rds306.rom)
 - [RDS 3.05](rds305.rom)
-- [Руководство пользователя](https://github.com/ImproverX/RDS/blob/v3.10.1/manuals/rds-rpol.txt)
-- [Руководство программиста](https://github.com/ImproverX/RDS/blob/v3.10.1/manuals/rds-rpro.txt)
+- [Руководство пользователя](user-manual.md)
+- [Руководство программиста](programmer-manual.md)
 - [Дисковая версия BASIC 2.5 для RDS](../basic/2.5_disk/)
 
 ![Экран RDS](rds.png)
