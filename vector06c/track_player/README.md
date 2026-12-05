@@ -15,4 +15,9 @@ authors:
 
 Авторы музыки: Manwe, RDC и другие.
 
+## Cooltech
+
+- `cooltech.rom` использует встроенный таймер ВИ53 и ШИМ.
+- `COOLTECH.COM` выводит звук через регистры громкости AY-3-8910 на портах `14h` и `15h`
+
 ![Screenshot 1](spc6pwm2j.png)

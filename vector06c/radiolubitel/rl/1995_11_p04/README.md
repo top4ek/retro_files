@@ -6,6 +6,8 @@ tags:
   - magazine
   - hardware
   - software
+authors:
+  - barkar
 ---
 
 Публикация из «Радиолюбитель» - 1995 - №11. - С.4,5.
