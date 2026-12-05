@@ -1,5 +1,6 @@
 ---
 name: TESTHDD
+date: 1995
 tags:
   - hdd
   - disk
