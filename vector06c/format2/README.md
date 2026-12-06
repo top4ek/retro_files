@@ -5,7 +5,8 @@ authors:
 tags:
   - disk
   - utility
-require: microdos
+require:
+  - microdos
 ---
 
 [FORMAT2.COM](FORMAT2.COM) — программа форматирования гибких дисков для «Вектора-06Ц».
