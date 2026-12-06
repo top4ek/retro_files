@@ -2,6 +2,8 @@
 name: TAB
 tags:
   - utility
+require:
+  - microdos
 authors:
   - unknown
 ---
