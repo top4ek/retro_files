@@ -1,0 +1,268 @@
+10 REM reklama
+20 COLOR15,0,0
+30 DATA7,9,wektor-06c,2,kirowskij,2,priborostroitelxnyj,1,zawod,4,2,15,issledowatelx,2,nau~no-,2,tehni~eskij,2,kooperatiw,2
+40 DATA3,12,predlagaet,2,programnoe,2,obespe~enie,2,dlq wseh !,2
+50 DATA4,15,SOFTWARE,3,igry,5,testy,4,trenavery,2,10,15,,1,goroskop,3,* zodiak,3,,1
+60 CLS:FORX=10TO90STEP20
+70 PLOTX,150-X,2:READC:COLORC:LINEX+165,250-X,BF
+80 READC:COLORC:FORK=1TO4:READE$,M
+90 PLOTX+10,255-X-K*20,2:LINEM,1,BS:PRINTE$:NEXTK
+100 PLAY"CBAGFEDC":PAUSE3:NEXTX
+110 E$=INKEY$:IFE$=""GOTO 110
+120 CLS: COLOR15,0,7
+130 FORK=10TO15
+140 PLOT0,100:LINE2,2,BS:PRINT" *** goroskop ***":PLAY"C...C..":COLORK,0,K
+150 REM instrukciq
+160 PLOT0,170:LINE3,4,BS:PRINT" *  zodiak *":PLAY"CB.CD.":COLORK,0,K:PAUSE1 :NEXTK
+170 COLOR15,0,3:PRINT"dlq nahovdeniq wa{ego goroskopa           neobhodimo wwesti dwa ~isla:"
+180 PRINT"mesqc w kotorom wy rodilisx i denx wa{ego rovdeniq, a tak ve ukazatx wa{ pol        na~alxnymi bukwami *m* ili *v*. 
+190 PRINT""
+200 REM wwod dannyh
+210 PRINT"":PAUSE2
+220 PRINT""
+230 GOTO 250
+240 PRINT"o{ibkka wwoda"
+250 INPUT"mesqc rovdeniq";A
+260 IF A>12 OR A<1GOTO 240
+270 GOTO 290
+280 PRINT"o{ibkka wwoda"
+290 INPUT"data";B
+300 IF B>31 OR B<1GOTO 280
+310 INPUT"pol m/v";C$
+320 CLS:COLOR15,0,4
+330 REM obrabotka dannyh
+340 IFA=1AND B<=20THEN 590
+350 IFA=1AND B>=21THEN 760
+360 IFA=2AND B<=19THEN 760
+370 IFA=2AND B>=20THEN 930
+380 IFA=3AND B<=20THEN 930
+390 IFA=3AND B>=21THEN 1100
+400 IFA=4AND B<=20THEN 1100
+410 IFA=4AND B>=21THEN 1270
+420 IFA=5AND B<=22THEN 1270
+430 IFA=5AND B>=23THEN 1440
+440 IFA=6AND B<=21THEN 1440
+450 IFA=6AND B>=22THEN 1610
+460 IFA=7AND B<=22THEN 1610
+470 IFA=7AND B>=23THEN 1780
+480 IFA=8AND B<=22THEN 1780
+490 IFA=8AND B>=23THEN 1950
+500 IFA=9AND B<=22THEN 1950
+510 IFA=9AND B>=23THEN 2120
+520 IFA=10AND B<=22THEN 2120
+530 IFA=10AND B>=23THEN 2290
+540 IFA=11AND B<=21THEN 2290
+550 IFA=11AND B>=22THEN 2460
+560 IFA=12AND B<=22THEN 2460
+570 IFA=12AND B>=23THEN 590
+580 REM teksty goroskopow
+590 PRINT"wy kozerog":PAUSE3
+600 PRINT"osnownye ~erty haraktera:"
+610 IF C$="M"THEN GOTO 650
+620 IF C$="m"THEN GOTO 650
+630 PRINT"celeustremlennostx, skrytnostx,            zasten~iwostx, nezawisimostx.":PAUSE3
+640 GOTO 660
+650 PRINT"wynosliwostx, ~estol`bie, celeustrem-     lennostx, ~uwstwitelxnostx.":PAUSE3
+660 PRINT"rodstwo harakterow- telec, dewa            ":PAUSE3
+670 PRINT"l`bowx druvba- ryby, skorpion.":PAUSE3
+680 PRINT" otsutstwie wzaimoponimaniq skorpion, ryby":PAUSE3
+690 PRINT"protiwopolovnotx harakterow- rak":PAUSE3
+700 PRINT"rekomenduemyj brak- skorpion, strelec,    ryby":PAUSE3
+710 PRINT"simwol - zemlq":PAUSE3
+720 PRINT"planeta - saturn":PAUSE2
+730 PRINT"kamenx -granat":PAUSE3
+740 PRINT"talisman- ~ernyj kot":PAUSE3
+750 GOTO 2630
+760 PRINT"wy wodolej":PAUSE2
+770 PRINT"osnownye ~erty haraktera:"
+780 IF C$="M"THEN GOTO 820
+790 IF C$="m"THEN GOTO 820
+800 PRINT"obaqnie, rabotosposobnostx, legkomys-     lie, samootwervennostx":PAUSE3
+810 GOTO 830
+820 PRINT"protiwore~iwostx, gumannostx, me~ta-      telxnostx, sdervannostx":PAUSE3
+830 PRINT"rodstwo harakterow- bliznecy,wesy            ":PAUSE3
+840 PRINT"l`bowx druvba- strelec, owen":PAUSE3
+850 PRINT" otsutstwie wzaimoponimaniq skorpion        telec":PAUSE3
+860 PRINT"protiwopolovnotx harakterow- lew":PAUSE2
+870 PRINT"rekomenduemyj brak- telec, wesy":PAUSE2
+880 PRINT"simwol - wozduh":PAUSE2
+890 PRINT"planeta - saturn":PAUSE2
+900 PRINT"kamenx -ametist":PAUSE2
+910 PRINT"talisman- kl`~"
+920 GOTO 2630
+930 PRINT"wa{ znak zodiaka ryby":PAUSE2
+940 PRINT"osnownye ~erty haraktera:"
+950 IF C$="M"THEN GOTO 990
+960 IF C$="m"THEN GOTO 990
+970 PRINT"|goizm, prisposoblqemostx, izq}estwo      sozercatelxnostx":PAUSE3
+980 GOTO 1000
+990 PRINT"}edrostx, muvestwo, iskrennostx,           sprawedliwostx":PAUSE3
+1000 PRINT"rodstwo harakterow- rak, skorpion            ":PAUSE2
+1010 PRINT"l`bowx druvba- kozerog,telec":PAUSE2
+1020 PRINT" otsutstwie wzaimoponimaniq-strelec,        bliznecy":PAUSE2
+1030 PRINT"protiwopolovnotx harakterow- dewa":PAUSE2
+1040 PRINT"rekomenduemyj brak- kogerog, owen,        skorpion":PAUSE2
+1050 PRINT"simwol - woda":PAUSE2
+1060 PRINT"planeta - `piter":PAUSE2
+1070 PRINT"kamenx -serdolik":PAUSE2
+1080 PRINT"talisman- wenzelx":PAUSE2
+1090 GOTO 2630
+1100 PRINT"wy owen":PAUSE2
+1110 PRINT"osnownye ~erty haraktera:"
+1120 IF C$="M"THEN GOTO 1160
+1130 IF C$="m"THEN GOTO 1160
+1140 PRINT"legkomyslie, kapriznostx, uprqmstwo,      rewniwostx":PAUSE3
+1150 GOTO 1170
+1160 PRINT"prakti~nostx, ~uwstwennostx, rasto~i-     telxnostx, vizneradosnostx"
+1170 PRINT"rodstwo harakterow- lew, strelec           ":PAUSE2
+1180 PRINT"l`bowx druvba- bliznecy, wodolej":PAUSE2
+1190 PRINT" otsutstwie wzaimoponimaniq-kozerog, rak":PAUSE2
+1200 PRINT"protiwopolovnotx harakterow- wesy":PAUSE2
+1210 PRINT"rekomenduemyj brak- dewa, ryby":PAUSE2
+1220 PRINT"simwol - ogonx":PAUSE2
+1230 PRINT"planeta - mars":PAUSE2
+1240 PRINT"kamenx -brilliant":PAUSE2
+1250 PRINT"talisman- molot":PAUSE2
+1260 GOTO 2630
+1270 PRINT"wy telec":PAUSE2
+1280 PRINT"osnownye ~erty haraktera:"
+1290 IF C$="M"THEN GOTO 1330
+1300 IF C$="m"THEN GOTO 1330
+1310 PRINT"wspylx~iwostx, agressiwnostx, besstak-    tnostx, |nergi~nostx":PAUSE3
+1320 GOTO 1340
+1330 PRINT"optimizm, ~estol`bie, agressiwnostx,      sila woli.":PAUSE3
+1340 PRINT"rodstwo harakterow- dewa kozerog           ":PAUSE2
+1350 PRINT"l`bowx druvba- ryby, rak":PAUSE2
+1360 PRINT" otsutstwie wzaimoponimaniq-lew,           wodolej":PAUSE2
+1370 PRINT"protiwopolovnotx harakterow- skorpion":PAUSE2
+1380 PRINT"rekomenduemyj brak- bliznecy, strelec":PAUSE2
+1390 PRINT"simwol - zemlq":PAUSE2
+1400 PRINT"planeta - wenera":PAUSE2
+1410 PRINT"kamenx -izumrud":PAUSE2
+1420 PRINT"talisman- sowa":PAUSE2
+1430 GOTO 2630
+1440 PRINT"wy rodilisx pod sozwezdiem- bliznecy":PAUSE2
+1450 PRINT"osnownye ~erty haraktera:"
+1460 IF C$="M"THEN GOTO 1500
+1470 IF C$="m"THEN GOTO 1500
+1480 PRINT"l`boznatelxnostx, obaqnie, peremen~iwostx  razdravitelxnostx":PAUSE3
+1490 GOTO 1510
+1500 PRINT"ostroumie, nezawisimostx, um,             intelligent":PAUSE3
+1510 PRINT"rodstwo harakterow- kozerog, dewa,        telec            ":PAUSE2
+1520 PRINT"l`bowx druvba- lew, owen":PAUSE2
+1530 PRINT" otsutstwie wzaimoponimaniq-ryby, dewa":PAUSE2
+1540 PRINT"protiwopolovnotx harakterow- strelec":PAUSE2
+1550 PRINT"rekomenduemyj brak- lew, wesy, wodolej":PAUSE2
+1560 PRINT"simwol - wozduh":PAUSE2
+1570 PRINT"planeta - merkurij":PAUSE2
+1580 PRINT"kamenx -agat":PAUSE2
+1590 PRINT"talisman- uv":PAUSE2
+1600 GOTO 2630
+1610 PRINT"wa{e sozwezdie rak":PAUSE2
+1620 PRINT"osnownye ~erty haraktera:"
+1630 IF C$="M"THEN GOTO 1670
+1640 IF C$="m"THEN GOTO 1670
+1650 PRINT"sentimentalxnostx, otkrowennostx ,        wera, samootwervennostx":PAUSE2
+1660 GOTO 1680
+1670 PRINT"terpeliwostx, intuiciq, porqdo~nostx,      ~uwstwitelxnostx":PAUSE2
+1680 PRINT"rodstwo harakterow- skorpion, ryby            ":PAUSE2
+1690 PRINT"l`bowx druvba- dewa, telec":PAUSE2
+1700 PRINT" otsutstwie wzaimoponimaniq-owen, wesy":PAUSE2
+1710 PRINT"protiwopolovnotx harakterow- kozerog":PAUSE2
+1720 PRINT"rekomenduemyj brak- telec, wesy":PAUSE2
+1730 PRINT"simwol - woda":PAUSE2
+1740 PRINT"planeta - mars":PAUSE2
+1750 PRINT"kamenx -rubin":PAUSE2
+1760 PRINT"talisman- klewer":PAUSE2
+1770 GOTO 2630
+1780 PRINT"wa{e sozwezdie lew":PAUSE2
+1790 PRINT"osnownye ~erty haraktera:"
+1800 IF C$="M"THEN GOTO 1840
+1810 IF C$="m"THEN GOTO 1840
+1820 PRINT"iskrennostx, bezkompromistnostx,          dobrota, trebowatelxnostx":PAUSE3
+1830 GOTO 1850
+1840 PRINT"}edrostx, naiwnostx, temperamentnostx,    gordostx":PAUSE2
+1850 PRINT"rodstwo harakterow- strelec, owen            ":PAUSE2
+1860 PRINT"l`bowx druvba- wesy, bliznecy":PAUSE2
+1870 PRINT" otsutstwie wzaimoponimaniq skorpion,      telec":PAUSE2
+1880 PRINT"protiwopolovnotx harakterow- wodolej":PAUSE2
+1890 PRINT"rekomenduemyj brak- skorpion, strelec,    wesy":PAUSE2
+1900 PRINT"simwol - ogonx":PAUSE2
+1910 PRINT"planeta - solnce":PAUSE2
+1920 PRINT"kamenx -sardaniks":PAUSE2
+1930 PRINT"talisman- bovxq korowka"
+1940 GOTO 2630
+1950 PRINT"wa{e sozwezdie dewa":PAUSE2
+1960 PRINT"osnownye ~erty haraktera:"
+1970 IF C$="M"THEN GOTO 2010
+1980 IF C$="m"THEN GOTO 2010
+1990 PRINT"zasten~iwostx, urawnowe{annostx,          racionalizm, skeptizm":PAUSE3
+2000 GOTO 2020
+2010 PRINT"pedantizm, besstra{ie, l`boznatelxnostx,  um":PAUSE3
+2020 PRINT"rodstwo harakterow- kozerog, telec            ":PAUSE2
+2030 PRINT"l`bowx druvba- skorpion, rak":PAUSE2
+2040 PRINT" otsutstwie wzaimoponimaniq bliznecy,      strelec":PAUSE2
+2050 PRINT"protiwopolovnotx harakterow- ryby":PAUSE2
+2060 PRINT"rekomenduemyj brak- kogerog, skorpion":PAUSE2
+2070 PRINT"simwol - zemlq":PAUSE2
+2080 PRINT"planeta - merkurij":PAUSE2
+2090 PRINT"kamenx -sapfir":PAUSE2
+2100 PRINT"talisman- kuzne~ik"
+2110 GOTO 2630
+2120 PRINT"wa{e sozwezdie wesy":PAUSE2
+2130 PRINT"osnownye ~erty haraktera:"
+2140 IF C$="M"THEN GOTO 2180
+2150 IF C$="m"THEN GOTO 2180
+2160 PRINT"kapriznostx, lennostx, |goizm,            laskowostx":PAUSE3
+2170 GOTO 2190
+2180 PRINT"urawnowe{ennostx, l`bwiobwilxnostx        |legantnostx, dobrodu{ie":PAUSE3
+2190 PRINT"rodstwo harakterow- wodolej, bliznecy            ":PAUSE2
+2200 PRINT"l`bowx druvba- strelec,lew":PAUSE2
+2210 PRINT" otsutstwie wzaimoponimaniq rak, kozerog":PAUSE2
+2220 PRINT"protiwopolovnotx harakterow- owen":PAUSE2
+2230 PRINT"rekomenduemyj brak- bliznecy, lew":PAUSE2
+2240 PRINT"simwol - wozduh":PAUSE2
+2250 PRINT"planeta - wenera":PAUSE2
+2260 PRINT"kamenx -opal":PAUSE2
+2270 PRINT"talisman- serdce"
+2280 GOTO 2630
+2290 PRINT"wa{e sozwezdie- skorpion":PAUSE2
+2300 PRINT"osnownye ~erty haraktera:"
+2310 IF C$="M"THEN GOTO 2350
+2320 IF C$="m"THEN GOTO 2350
+2330 PRINT"skrytnostx, podozritelxnostx, ~estnostx   indiwidualizm":PAUSE3
+2340 GOTO 2360
+2350 PRINT"temperamentnostx, vestokostx,             |nergi~nostx, razdravitelxnostx.":PAUSE3
+2360 PRINT"rodstwo harakterow- ryby, rak            ":PAUSE2
+2370 PRINT"l`bowx druvba- kozerog, dewa":PAUSE2
+2380 PRINT" otsutstwie wzaimoponimaniq lew, wodolej"
+2390 PRINT"protiwopolovnotx harakterow- telec":PAUSE2
+2400 PRINT"rekomenduemyj brak- rak, kozerog":PAUSE2
+2410 PRINT"simwol - woda":PAUSE2
+2420 PRINT"planeta - mars":PAUSE2
+2430 PRINT"kamenx -topaz":PAUSE2
+2440 PRINT"talisman- majskij vuk"
+2450 GOTO 2630
+2460 PRINT"wa{e sozwezdie strelec":PAUSE2
+2470 PRINT"osnownye ~erty haraktera:"
+2480 IF C$="M"THEN GOTO 2520
+2490 IF C$="m"THEN GOTO 2520
+2500 PRINT"nezawisimostx, prakti~nostx,              |kstrawagantnostx, optimizm":PAUSE2
+2510 GOTO 2530
+2520 PRINT"viznestojkostx, grubostx, awant`rizm      dobrodu{ie":PAUSE2
+2530 PRINT"rodstwo harakterow- owen, lew            ":PAUSE2
+2540 PRINT"l`bowx druvba- wodolej, wesy":PAUSE2
+2550 PRINT" otsutstwie wzaimoponimaniq dewa, ryby":PAUSE2
+2560 PRINT"protiwopolovnotx harakterow- bliznecy":PAUSE2
+2570 PRINT"rekomenduemyj brak- telec, wodolej":PAUSE2
+2580 PRINT"simwol - ogonx":PAUSE2
+2590 PRINT"planeta - `piter":PAUSE2
+2600 PRINT"kamenx -bir`za":PAUSE2
+2610 PRINT"talisman- podkowa"
+2620 GOTO 2630
+2630 PAUSE5:PRINT""
+2640 PRINT"e}e velaete d/n"
+2650 E$=INKEY$:IFE$=""GOTO 2650
+2660 IF E$="D"OR E$="d" GOTO 120
+2670 IF E$="N"OR E$="n" GOTO 2680
+2680 PRINT"do swidaniq"
