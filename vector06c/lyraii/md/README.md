@@ -9,6 +9,8 @@ tags:
 authors:
   - ses
   - merinov
+require:
+  - microdos
 ---
 
 Дема Lyra-II с intro от S.E.S.
