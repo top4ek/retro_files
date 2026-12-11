@@ -1,0 +1,17 @@
+OPERANDS IN BRACKETS [...] ARE OPTIONAL
+NOMERIC VALUES:"N" ARE DECIMAL: "X" HEX
++[N]     STEP IN [N] SECTORS
+-[N]     STEP OUT [N] SECTORS
+  #      PRINT DISK PARAMETERS FOR CURR DRIVE
+=XXX     SEARCH FOR ASCII XXX FROM CURR SECTOR
+         CAUTION: UPPER/LOWER CASE MATTERS
+         USE <XX> FOR HEX:
+         TO FIND "IN0" USE: #<DB><0> OR
+         "<TAB>H,0<GR><LF>"USE: #<9>H,0<D><A>"
+ <       SAVE CURRENT SECTOR IN TO MEM BUFF
+ >       RESTORE SAVED SECTOR
+ ?       GIVE HELP
+A[FF,TT] ASCII DUMP
+C        CHANGE
+         CHADDR,BYTE,BYTE ...<HEX>
+
