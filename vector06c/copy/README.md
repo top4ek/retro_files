@@ -13,6 +13,7 @@ tags:
 
 - [COPY 2.1 для МикроДОС](microdos)
 - [DISK-COPY V1.1](diskcopy)
+- [TRD-COPY](trd_copy)
 - [Copy 2.1](2.1)
 - [Copy DeltΔ](Delta)
 - [COPY-ALL](all)
