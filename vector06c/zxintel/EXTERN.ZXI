@@ -1,0 +1,4 @@
+
+EXTERN	IXBUF,IYBUF,DHL,DPSW,DPSW2,@EXX,@EXAF,SBCHLH,SBCHLD,SBCHLB
+EXTERN	SBCHLSP,@RLD,@RRD,@LDIR,@LDDR,@LDI,@LDD,@CPIR,@CPDR,@CPI,@CPD
+
