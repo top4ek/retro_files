@@ -27,8 +27,25 @@ BDOS и точку входа монитора `F803h`; на «Векторе-06
 
 - [PLMAST.COM](PLMAST.COM) — исполняемый файл, 7 168 байт, адрес загрузки `0100h`.
 - [PLATA.PLA](PLATA.PLA) — файл разводки платы, читаемый Plat Master, 768 байт.
+- [platmaster.fdd](platmaster.fdd) — сборный образ дискеты, 839 680 байт, содержащий `PLMAST.COM`, `PLATA.PLA`, `PLMASTER.TXT` и 27 других файлов.
 - [original.7z](original.7z) — исходный файл `PLMASTER.TXT` (кодировка CP866) до переоформления.
 - [Средство разработки ПО ATAS](../atas/README.md) — в архиве `atas.zip` сохранены исходные тексты Plat Master на языке ATAS (каталог `Plmast/`).
+
+## Образ дискеты
+
+[platmaster.fdd](platmaster.fdd) — cборная дискета; её происхождение как оригинального дистрибутива Plat Master не установлено.
+
+Помимо `PLMAST.COM`, `PLATA.PLA` и `PLMASTER.TXT`, в каталоге образа находятся
+27 файлов другого назначения: `BOLD--R.SFT`, `BOLDFONT.FNT`, `BUCKROG.ZXS`,
+`CLOWN.BSV`, `CLOWN.PAL`, `COMBAT.SNC`, `CONFIG.DAT`, `DEVA.SCR`, `EXOLON.MON`,
+`GLAZ.SZX`, `HOBBIT.SPT`, `KUZNEC.PAT`, `PENDISK.BPP`, `PENDISK.PPP`,
+`PICT.RMB`, `PICT.SPR`, `PORNO07.VHS`, `PUZO.ZG1`, `REMBO.PPP`, `RFONT.FNS`,
+`ROBOCOP.SCR`, `ROBOT.GET`, `RUKOPIS.ZG4`, `SNC.BAK`, `TIGER.PCX`, `TIGER.SZX`,
+`ZNAK.512`. Файлы Plat Master записаны в конце каталога, после остальных.
+
+Системная область образа (первые четыре дорожки, 40 960 байт) полностью
+заполнена байтом `E5h`: загрузчика нет, диск не является самозагружающимся.
+Для работы нужна CP/M-совместимая система, загруженная с другого носителя.
 
 В состав `PLMAST.COM` входит подпись графического драйвера принтера `GDP41`
 для ПК «Вектор-06Ц»: `25.10.1992 s-peterburg denisow a. e. t 247-67-66`.
