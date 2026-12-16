@@ -12,4 +12,14 @@ authors:
 
 Распространялась кооперативом COMAN.
 
-![Screenshot 1](nashchha.png)
+![Игровой экран](nashchha.png)
+![Заставка](nashchha_title.png)
+![Заставка варианта «Вектор»](nashest_vec_title.png)
+
+## Файлы
+
+Все файлы — автономные ROM-образы, загружаемые с адреса `0100h`; CP/M/BDOS не используются.
+
+- [nashchha.rom](nashchha.rom) — образ игры, 30 720 байт.
+- [NASHEST.rom](NASHEST.rom) — образ игры, 33 408 байт.
+- [nashest-vektor.rom](nashest-vektor.rom) — вариант с заставкой «Волгоградский центр „Вектор“», 26 368 байт.
