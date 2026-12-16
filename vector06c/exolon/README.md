@@ -11,10 +11,12 @@ screenshots:
   - exolon2.png
 date: 1993
 ---
+
 Адаптация культовой игры с ZX Spectrum.
 
 В архиве также [дисковая версия](exolond.com), с бессмертием, [версия от ASOFT](exolon_asoft.rom) с возможностью вкл/выкл бесконечной жизни
 и версия с таймерной музыкой от [Ивана Городецкого](../../authors/ivagor).
+Упакованный [exolon.rom](exolon.rom) после распаковки совпадает с [exolond.com](exolond.com).
 
 См. также [Ужас 3](../uzhas), [Unknown](../unknown)
 
