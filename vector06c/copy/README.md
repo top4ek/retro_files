@@ -14,6 +14,7 @@ tags:
 - [COPY 2.1 для МикроДОС](microdos)
 - [DISK-COPY V1.1](diskcopy)
 - [DISCCOPY V1.0](dcopy)
+- [COPY 26](copy26)
 - [TRD-COPY](trd_copy)
 - [Copy 2.1](2.1)
 - [Copy DeltΔ](Delta)
@@ -52,3 +53,5 @@ tags:
 ![Screenshot 11](./t/copyt_0-18-25.png)
 
 ![Screenshot 12](./tf/COPYTF1.gif)
+
+![Screenshot 13](./copy26/screenshot.png)
