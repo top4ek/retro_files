@@ -1,0 +1,259 @@
++ Hotflash notes.
+*                  
+A funkcionalxnye klawi{y:    
+
+ /  -- wyzow spiska komand    
+ "  -- wwod teksta       
+ '  -- powtor teksta               
+ =  -- perejti k .....             
+ !  -- peres~et             
+ ;  -- smena okna |krana           
+ & --wozwra}aet uprawlenie teku}emu ispolnite
+      lxnomu fajlu  .XQT  .                  
+ uprawlenie kursorom takve wozmovno ~erez klawi{y
+        CTRL/E   CTRL/X   CTRL/S   CTRL/D
+        wwerh    wniz     wlewo   wprawo
+
+                                          
+B zadanie imeni fajla     
+
+ imq fajla movet sostoqtx iz (1-8) simwolow, krome . , :  [ ] * ?                                                                        
+
+ klawi{a [ET], pri navatii wywodit katalog diskowyh fajlow.                                                                                            
+
+                 klawi{a [ESC], pri navatii wyswe~iwaet w komandnoj stroke imq fajla, zagruvennogo poslednim.                                                                                                                                                                                                 
+
+            
+                
+                
+                
+                    
+
+                                                                            
+                                                                     
+C opredelitx rang:  
+
+                                                                                                                                                                                                                           
+
+   RANGE --- l`boj iz posledu`}ih.
+   ROW ----- ~isla s 1 po 254                                             
+   COLUMN -- bukwa (ili dwe bukwy) s A po BK. primer: AF.                      
+   CELL  --- q~ejka,perese~enie kolonki i stroki.primer: J10.      
+   ROW RANGE -- obozna~.dwuh rqdow,razdelennyh [:].primer:interwal 43:210
+   COLUMN RANGE - obozna~.dwuh kolonok,razdelen.[:].primer:interwal A:BC.
+   BLOCK --- obozna~eniq dwuh q~eek, razdelennyh dwoeto~iem.primer: D5:AP75 interwal,granicy lewyj wwerh.-prawyj nivn.ugol
+
+ pustoj interwal (zadawaemyj navatiem klawi{y [ET]) ozna~aet teku}u` q~ejku;rqd;kolonku. 
+ ALL(wse) ozna~.interwal A1:<posl.kol/rqd>
+ klawi{a [ESC] pozwalqet primenitx klawi{y so strelkami dlq ukazaniq na nuvnu` q~ejku.                               
+D  sle{ kommandy: 
+   A(RRaNGe)--- sortirowka q~eek w porqdke wozrastan.,ubywan.
+   B(LaNk)----- stiraet sodervimoe q~eek.           
+   C(oPY)------ kopiruet sodervimoe q~ejki w drugoj u~astok tab.
+   D(eLete)---- udalenie rqdow ili kolonok.   
+   E(DIt)------ redaktirowatx sodervimoe q~ejki.
+   F(oRmat)---- ustanawliwaet format: globalxn;kolonki;rqda;zapisi.         
+   G(LoBaL)---- ustanawliwaet globalxnyj revim dlq wsej tabl. 
+   I(NSeRt)---- wstawitx pustoj rqd;kolonku
+   L(oaD)------ zagruzitx s diska sodervimoe tablicy,zna~eniq i ustanow.form
+   M(oVe)------ pereme}aet interwal rqdow;kolon. na drugoj u~astok
+   O(utput)---- wywod tablicy (~astx) na acpu,terminal,disk (disk.fajlom) 
+   P(RoteCt)--- za}ita sodervimogo q~eek            
+   Q(UIt)---- wyhod iz programmy SUPERCALC-2
+   R(ePLICate)- razmnovenie q~ejki,~asti rqda,kolonki.         
+   S(aVe)------ zapisx tablicy na disk.                
+   T(ItLe)----- blokiruet pereme}enie rqdow i kolonok.               
+   U(NPRoteCt)- snqtie za}ity.                       
+   W(INDoW)---- razbiwaet |kran na 2-~asti
+   X(eXeCUte)-- ispolnqet komandy diskowogo fajla .XQT  .   
+   Z(aP)------- o~istitx rabo~ee pole                                 
+E korrektirowka formul:      
+
+ uporqdo~itx ssylki na q~ejki w formulah, primenitelxno k ih nowomu mestopoloveni`.               
+
+   N(o aDJUSt) - bez korrektirowki.                              
+   A(SK) ------- zapros korrektirowki.                                                       
+   V(aLUES) ---- tolxko zna~eniq.                                            
+   +  -- slovenie zna~eniq ishodnoj q~ejki so zna~eniem q~ejki-adresata,summa wwide konstanty pome}aetsq w q~ejku-adresat
+   -  -- wy~itanie iz q~ejki-adresata zna~enie ishodnoj q~ejki,raznostx wwide ~islowoj konstanty pome}aetsq w q~ejku-adresat.    
+   *  -- umnovenie zna~enie ishodnoj q~ejki na zna~enie sootwetstwu`}ej q~ejki-adresa,proizwedenie wwide konstanty w q~ejku-adr.
+   /  -- delenie zna~enie q~ejki-adresata na zna~enie sootwetstwu`}ej ishodnoj q~ejki,~astnoe wwide konstanty w q~ejku-adres.
+
+ klawi{a [ET] wkl. standartnyj wariant-s korrektirowkoj. dlq drugogo warianta wwesti ; i simwol warianta.  
+F koman.TITLE
+
+ blokiruet pereme}enie rqdow i kolonok po displejnomu oknu wo wremq "prokrutki" tablicy.             
+
+ustanowki
+
+     H(oRIZONTAL) - blokiru`tsq teku}ij i wse rqdy, wy{e ego
+
+     V(ERTICAL) --- blokiru`tsq teku}aq i wse kolonki slewa ot nee.
+
+     B(OTH) --- blokiru`tsq teku}ie rqd i kolonka.  
+
+     C(LEAR) -- blokirowka snimaetsq.  
+G komanda GLOBAL:        
+
+    R(OW-WISE) ---- wy~islenie po rqdam.                                                                                     
+    C(OLUMN-WISE) - wy~islenie po kolonkam.                                                                         
+    A(UTOMATIC RECALCULATION) - awtomati~eskij peres~et zna~enij.                                                      
+    M(ANUAL RECALCULATION) - peres~et zna~enij, tolxko posle wwoda simwola    "!".
+
+ ustanowka revimow indikacii:                                            
+
+    T(AB) --- blokirowka tabli~nogo kursora (wkl./wykl.)                                              
+    B(ORDERS) - indikaciq tabli~nyh granic (wkl./wykl.)                           
+    F(oRMULA DISPLAY) - indikaciq formul (wkl./wykl.)                                                               
+    N(EXT) ---- perehod kursora w sledu`}u` q~ejku (wkl./wykl)                                                                              
+H obzor formatow:  
+
+~etyre urownq formata indikacii q~ejki.                                       
+
+    E(NTRY) -- ustanawliwaet format zapisi.                             
+
+    R(OW) ---- ustanawliwaet format interwala rqda.                                                    
+
+    C(OLUMN) - ustanawliwaet format interwala kolonok.                                                           
+
+    G(LOBAL) - ustanawliwaet globalxnyj format.                                                                  
+
+    D(EFINE) - tablica opredeleniq formatow.  
+I koman. wyhod:
+
+     Y(ES) -- wyh. iz SUPERCALC2, nezapisannaq tablica stiraetsq iz pamqti kompx`tera.   
+
+     N(o) --- otmena komandy.                    
+
+     T(o) --- (k ....) neposredstwennyj perehod ot SUPERCALC2 k l`boj drugoj programme.ukavite imq fajla s programmoj,velaemu` dlq raboty.   
+J komanda ZAP:
+
+     Y(ES) -- steretx wse (soder. q~eek, displ. formaty), ne zapisywaq.               
+
+     N(o) --- prerwatx wypolnenie komandy.       
+
+     C(ONTENTS) stiraet wse iz tablicy, no sohranqet sodervimoe tablicy formatow polxzowatelq w teku}em polovenii.            
+K komanda WINDOW:               
+
+     H(ORIZONTAL) -- gorizontalxnoe razdelenie.                     
+
+     V(ERTICAL) ---- wertikalxnoe razdelenie.                          
+
+     C(LEAR) ------- otmena razdeleniq.                              
+
+     S(YNCHRONIZE) - sinhronnaq prokrutka wdolx linii razdela.                                  
+
+     U(NSYNCH.) ---- nesinhronnaq prokrutka.                                       
+L formaty.       
+ wozmovny sledu`}ie formaty indikacii:                                 
+     I(NTEGER) -- celye ~isla.                               
+     $ ---------- dlq dwuh desqti~nyh znakow.                    
+     E(XPONENT) - ~isla tolxko w |ksponencialxnoj zapisi. 
+     G(ENERAL) -- ob}ij.                                      
+     * ---------- dlq diagramm.                                          
+     U(SER-DEFINED) 1-8 - opredelennyh polxzowatelem, tablicy formatow.                            
+     H(IDE) ----- skrytye zna~eniq.                                                                       
+
+                                                    
+     R(IGHT) -- wyrawniw. ~isel po prawomu znaku.
+     L(EFT) --- wyrawniw.~isel po lewomu znaku. 
+     T(EXT)L(EFT) - wyrawniwanie teksta po lewomu znaku.                                                                                        
+     T(EXT)R(IGHT)- wyrawniwanie teksta po prawomu znaku.                                                                                                 
+     0 - 127 -- {irina kolonki.                           
+     D(EFAULT)- standartnye warianty(G,R,TL,9)
+M komanda LOAD:
+
+     A(LL) ---- zagruzka wsej tablicy.                                                                                                                              
+
+     P(ART) --- zagruzka ~astx tablicy, iz rqda, werh/lewaq q~ejka.                                                                                           
+
+     C(ONSOLIDATE) - (ob'edenitx) summiruet sodervimoe q~eek tablicy s sodervimym sootwetswu`}ih q~eek diskowogo fajla.primer: /LOAD,[fajl],PART,ALL,A1,+.)               
+N komanda wywoda dannyh:
+
+     D(ISPLAY) -- wywod wsego, ~to nahoditsq na |krane displeq.                                                 
+
+     C(ONTENTS) - wywod tolxko sodervimogo q~eek.                                                 
+O komanda zapisi na disk:          
+
+     A(LL) ---- ws` tablicu zapisatx na disk.                                                                                 
+
+     V(ALUES) - tolxko zna~eniq.                                                                 
+
+     P(ART) --- (~astx) zapisx ukazannoj ~asti tablicy.                            
+P komanda redaktirow.
+
+ ispolxzuetsq dlq izmeneniq sodervimogo ishodnoj q~ejki. sodervimoe ishodnoj q~ejki perenositsq w stroku redaktirowaniq, gde ego movno menqtx to~no tak ve, kak i l`bu` wnowx wwodimu` informaci`. navatiem  klawi{y [ET].  
+
+ dannye iz stroki redaktirowaniq perenosqtsq w aktiwnu` q~ejku. uprawlenie klawi{ami pri redaktirowanii:
+  strelka wlewo   - wozwrat na odin simwol. 
+         (ili CTRL/S) 
+   strelka wprawo - wprawo na odin simwol.   
+         (ili CTRL/D)
+  strelka wwerh   - wstawitx probel. 
+         (ili CTRL/E)
+  strelka wniz    - steretx odin simwol. 
+         (ili CTRL/X)
+ drugie klawi{y, ispolxzu`}iesq pri redaktirow.
+      [TAB]  - pereme}aet kursor w na~alo redaktirowaniq ili w konec stroki.                  
+      [ESC]  - dlq zadaniq ishodnoj q~ejki movno ispolxzowatx |tu klawi{u teku}ej q~ejki. dlq |togo navmite [ESC], podwedite tabli~nyj kursor k nuvnoj q~ejke, potom navmite [ESC].                                                                                                                                                                          
+      CTRL/c - steretx          
+Q ustrojstwa wywoda:  
+
+      P(RINTER) - na pe~atx.                                                                                      
+
+      S(ETUP) --- pozwolqet izmenitx wse standartnye harakteristiki pe~ati.                                                                                           
+
+      C(ONSOLE) - wyhodnaq informaciq indiciruetsq na wa{em terminale.                 
+
+      D(ISK) ---- wyhodnoj dokument zapisywaetsq na disk. programma dobawlqet k imeni fajla obozna~enie .PRN                     
+R koman. stiraniq
+
+      R(OW) ---- interwal rqdow.                                       
+
+      C(OLUMN) - interwal kolonok.                   
+
+      F(ILE) --- imq fajla.                                                                                                                   
+S koman.kompanowka
+
+      uporqdo~iwaet tablicu otnositelxno zna~enij q~eek kakoj-libo kolonki ili kakogo-libo rqda.                                             
+                            
+                             
+                             
+                                
+                             
+
+       wozrasta`}ij porqdok sortirowki--(A,B,.....Z; ili 0,1,.....25...)                                                 
+
+       ubywa`}ij porqdok sortirowki -- (Z,...A; ili 25,....0)                                                                 
+
+ A(DJUST)?
+
+       Y(ES) --- uporqdo~itx s korrektirowkoj.         
+       N(o) ---- uporqdo~itx bez korrektirowki formul
+T prigla{aem w SUPERCALC
+
+programma SUPERCALC-2 prewra}aet |kran wa{ego kompx`tera w mo}nu`  |lektronnu` tablicu: dlq balansowyh ras~etow, wedomostej zarplaty, spiskow pacientow i drugih zada~.         
+
+SUPERCALC-2*** -- predostawlqet wam sledu`}ie wozmovnosti:
+
+ -- preobrazowywatx |lektronnu` tablicu w udobnyj dlq was wid;
+
+  -- wypolnqtx l`bye tipy tabli~nyh wy~islenij, kotorye wy ranx{e delali, ispolxzuq bumagu i karanda{;
+
+ -- ob'edinqtx |lektronnye tablicy; 
+
+ -- pe~atatx professionalxno oformlennye ot~ety;
+
+ -- wstawlqtx ot~etnu` informaci` w drugie dokumenty.               
+
+SUPERCALC-2  sodervit wstroennu` programmu podskazok, kotoraq movet bytx bystro wyzwana na |kran. dostato~no navatx klawi{u so znakom woprosa (?), i SUPERCALC-2 ob'qsnit wse ime`}iesq w dannoj situacii wozmovnosti wybora. krome togo wy wsegda movete wernutxsq w predydu}ee sostoqnie |lektronnoj tablicy.                                                                                                                  
+
+                                                                                                                                                                                                                                                        
+
+                                                                                                                                                          
+!                                                                 
+
+ -- pe~atatx professionalxno oformlennye ot~ety;
+
+ -- wstawlqtx ot~etnu` informaci` w drugie dokumenty.               
+
