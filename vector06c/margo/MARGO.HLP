@@ -1,0 +1,92 @@
+             		      wideo revim
+
+                                                      
+^O,^V wkl`~itx,wykl`~itx wstawku        ^I    wwesti tabulqci` (TAB)
+^S   marker wlewo na odin simwol        ^N    wwesti LF i CR
+^D   marker wprawo na odin simwOl       ^PX   wwesti w fajl simwol X
+^A   marker wlewo na odno slowo         ^J,LF HELP MARGO
+^F   marker wprawo na odno slowo        ^W    opustitx |kran na odnu stroku
+^Q   marker na odnu tabulqci`           ^Z    podnqtx |kran na odnu stroku
+^E   marker wwerh na odnu stroku        ^R    pokazatx predydu}u` stranicu
+^X   marker wniz na odnu stroku         ^C    pokazatx sledu`}u` stranicu
+^^   marker w na~alo/konec |krana       DEL   otmenitx predydu}u` komandu
+
+
+		^G   uni~tovitx simwol w pozicii markera
+		^\   udalitx lewu` ~astx teku}ego slowa
+		^T   udalitx prawu` ~astx teku}ego slowa
+		^U   udalitx lewu` ~astx teku}ej stroki
+		^K   udalitx prawu` ~astx teku}ej stroki
+		^Y   udalitx stroku i priznak ee konca
+
+					< navatx [LF] dlq prodolveniq >
+	           komandnyj revim
+
+uslownye obozna~eniq:
+	+-    wypolnenie operacij wpered/nazad
+  	@     obozna~enie CR ili LF
+	$     ESC ili ^Z ili CR
+	N     wypolnitx N raz,po umol~ani`-1 raz
+				N=#,to 65535 raz
+komandy:
+	+-NC    peredwinutx marker na N znakow
+	+-NL    peredwinutx marker na N strok
+	+-NT    otpe~atatx N strok
+	+-NP    peredwinutx na 23 stroki i raspe~atatx
+	+-ND    udalitx N simwolow
+	+-NK    udalitx N strok
+	NZ      zadervka N sekund
+	NITEXT$ wwesti "TEXT" N raz
+	I@      wkl`~itx revim wwoda(wyhod ESC ili ^Z)
+	A@,NATEXT$ dobawitx ili wstawitx odnu stroku
+	N<...>  cikl: powtoritx ... N raz, po umol~ani` #
+
+					< navatx [LF] dlq prodolveniq >
+                komandnyj revim
+
+     +-NFkl`~$   korotkij poisk kl`~a N raz
+     +-NNkl`~$   dlinnyj poisk kl`~a N raz
++-NSkl`~$TEXT$   podstanowka "TEXT" posle korotkogo poiska kl`~a
++-NRkl`~$TEXT$   zamena "TEXT" posle dlinnogo poiska kl`~a
+/F,/N,/S,/R      to vE w makroopredeleniqh  <skobkah>,gde nelxzq stawitx $
+Y[D:] imq.tip$   ~itatx fajl "imq.tip" s diska D w pozici` ukazatelq
+NW[D:] imq.tip$  zapisatx w fajl "imq.tip" N strok s pozicii ukazatelq
+            ^N   Bstawitx CR i LF w TEXT
+            ^Y   wstawitx ESC
+            ^A   neopredelennyj simwol w kl`~e poiska
+           ^OX   simwol,otli~nyj ot 'h' w kl`~e poiska
+           
+
+
+
+
+
+
+
+
+					< navatx [LF] dlq prodolveniq >
+                 komandnyj revim
+
+            NQP  pomestitx N linij B Q bufer
+           N/QP  dobawitx w Q bufer N strok
+				i uni~tovitx ih w fajle
+            NQG  polu~itx N kopij Q bufera w pozici` markera
+             QT  raspe~atatx Q bufer
+             QK  uni~tovitx Q bufer
+             QX  wypolnitx komandnu` stroku w Q bufere
+        QLTEXT$  zanesti TEXT w Q bufer
+        N/QLTEXT$  dobawitx N raz "TEXT" w Q bufer
+
+              V  whod w wideo revim
+             N!  wstawitx kod N w pozici` markera
+              ;  wse posledu`}ee s~itatx kommentariqmi
+              e  wyhod iz redaktora
+              n  konec redaktirowaniq i na~atx snowa
+         Q i ^C  prerywanie redaktirowaniq
+              o  wozwrat k ishodnomu fajlu
+             ^Q  HELP MARGO
+
+
+					< navatx [LF] dlq okon~aniq >
+
+
