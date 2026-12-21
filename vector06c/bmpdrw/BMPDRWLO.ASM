@@ -1,4 +1,3 @@
-
 neverend:	jmp	neverend
 
 bmpdrw4h:	push	h
@@ -171,4 +170,3 @@ to32:		.dw 0
 bmp:		.block 62+(32*256)	;слабоват tasm в математике
 
 		.end
-
