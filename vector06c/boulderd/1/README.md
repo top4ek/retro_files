@@ -23,4 +23,6 @@ authors:
 
 Контрольные суммы SHA-256: `boulder11.rom` — `48156a230edb9768db79e83224dfdfd7ac5f29e68e9a18f1628e341dc34ea52e`; `BOLDDASH.COM` — `a38a385facf7bdc1b0a31f85422074343686eda3d5901fb5ea4c252c769d788e`.
 
+- [DASH.COM](DASH.COM) — вариант 1.1 в виде COM-программы для загрузки с адреса `0100h` (27 648 байт, 216 записей CP/M). В отличие от [boulder11.rom](boulder11.rom) и [BOLDDASH.COM](BOLDDASH.COM), не содержит 512-байтовой начальной оболочки и 3 584-байтового завершающего блока. Первые 27 392 байта (`0000h–6AFFh`) побайтово совпадают с телом этих файлов по смещениям `0200h–6CFFh`; оставшиеся 256 байт (`6B00h–6BFFh`) — нули. Запускается сразу с `0100h` без обращения к BDOS: выводит титульный экран с меню `GAME`, `EDITOR`, `SAVE`, `LOAD`, `HELP`, `JOYSTICK` и подписями «Boulder Dash V(1.1)», «1992», «(C) RUSSIA SOFTWARE», «BY VYUNOV V..», «(C) COPYRIGHT COMAN 1992», «ALL RIGHTS RESERVED»; из меню открывается игра. Контрольная сумма SHA-256: `b7ac8ea6fdacb238a8377de3134e5fa5f65e0f84725c3557c797c88673b26787`.
+
 - [bouldush.rom](bouldush.rom) — версия 1.0 (27 776 байт). В заголовке — «Boulder Dash V(1.0)»; при запуске показывается заставка с орлом и надписью «Россия».
