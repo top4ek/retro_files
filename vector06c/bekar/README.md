@@ -4,12 +4,12 @@ tags:
   - music
   - utility
 authors:
-  - unknown
+  - zavgorudko
 require:
   - microdos
 ---
 
-«Бекар» (BEKAR) — музыкальный редактор для «Вектора-06Ц», версия 1.0. На заголовочном экране написано `BEKAR`, `muzykalxnyj redaktor V 1.0` и подпись `zawgorudxko a.w` (транслитерация фамилии Завгорудько А.В.).
+«Бекар» (BEKAR) — музыкальный редактор для «Вектора-06Ц», версия 1.0. На заголовочном экране написано `BEKAR`, `muzykalxnyj redaktor V 1.0` и подпись `zawgorudxko a.w` (транслитерация фамилии [Завгорудько А.В.](../../authors/zavgorudko/README.md)).
 
 [BEKAR.COM](BEKAR.COM) — COM-программа для CP/M-совместимой МикроДОС, размер 25 088 байт, SHA-256 `24170110bcbe4e1aa8d6fb8f2dc36d70b98b444d1d3187fe64d5cbd314aa77a3`. Написана на Microsoft BASIC-80 (BASCOM) с библиотекой BASLIB 5.2: в файле есть строка `BASLIB #890065 5.2 - OWNED BY MICROSOFT, 1979`. Загружается по адресу `0100h`, первая инструкция — `C3 9A 02` (`JMP 029Ah`).
 
