@@ -4,6 +4,7 @@ date: 1993-06
 tags:
   - test
   - utility
+  - sourcecode
 require:
   - microdos
 authors:
@@ -46,6 +47,16 @@ CBSTEST
 - `Speed [symbols per second] : ...` — скорость вывода символов в секунду.
 
 После этого программа завершается и возвращает управление в командную строку МикроДОС.
+
+## Исходные тексты
+
+[sources.7z](sources.7z) — архив исходных текстов для сборки утилиты:
+
+- `CBSTEST.C` — исходный текст утилиты;
+- `CONIO.H`, `WIOS.H`, `STDIO.H`, `STDDEF.H`, `BDOS.H` — необходимые заголовочные файлы;
+- `WIOS00.C` … `WIOS23.C` и `WIOS.SUB` — исходные тексты и сценарий сборки библиотеки `WIOS.REL`.
+
+Файлы сохранены под исходными именами и в исходных кодировках (CP866). Компилятор SuperSoft C 1.2.3 (`CC.COM`, `C2.COM`, `M80.COM`, `L80M.COM`, `LIB80.COM`) и библиотеки `LIBC.REL`, `C2PRE.REL`, `C2POST.REL` входят в комплект [BDS C для МикроДОС](../bds_microdos/README.md) ([bds-microdos.fdd](../bds_microdos/bds-microdos.fdd)).
 
 ## Материалы
 
