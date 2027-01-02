@@ -17,8 +17,8 @@ urls:
   - https://zx-pk.ru/threads/36953-igra-dizzy-dlya-vektora-06ts.html
 controls:
   rows:
-    - ["p", "q", "null", "null"]
-    - ["null", "up", "null", "null"]
+    - ["p", "q", null, null]
+    - [null, "up", null, null]
     - ["left", "down", "right", "space"]
 ---
 
